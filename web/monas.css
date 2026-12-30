@@ -55,6 +55,22 @@
 }
 
 @font-face {
+  font-family: "Mona10 Color Emoji";
+  src: url("Mona10ColorEmoji.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mona10 Color Emoji";
+  src: url("Mona10ColorEmoji.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Mona12 Color Emoji";
   src: url("Mona12ColorEmoji.woff2") format("woff2");
   font-weight: normal;
@@ -81,6 +97,22 @@
 @font-face {
   font-family: "Mona12 Emoji";
   src: url("Mona12Emoji-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MonaS10 Text";
+  src: url("MonaS10Text.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MonaS10 Text";
+  src: url("MonaS10Text-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -156,6 +188,15 @@
   font-family: "MonaS12", sans-serif;
   font-feature-settings: "locl" 1;
   font-language-override: "ZHH ";
+}
+
+.mona10-emoji-color {
+  font-family: "Mona10 Color Emoji", sans-serif;
+}
+
+.mona10-emoji-color-bold {
+  font-family: "Mona10 Color Emoji", sans-serif;
+  font-weight: 700;
 }
 
 .mona12-emoji-color {

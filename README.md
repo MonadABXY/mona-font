@@ -13,7 +13,7 @@ Mona Font is a pixel-style font that supports multilingual text, special symbols
 - **Style Options**: Original `Mona` and `Mona S`, which features straightened Hangul strokes.
 - **Localized Forms**: Supports region-specific CJK Ideographs using the OpenType `locl` feature.
 - **Kerning**: Kerning is applied to Latin characters for better readability.
-- **Emoji Support**: Includes both Color Emojis and Monochrome Emojis.
+- **Emoji Support**: 10px supports color emoji. 12px supports both color and monochrome emoji.
 
 ## Font Preview
 
@@ -39,9 +39,13 @@ Please choose the appropriate font file for your needs.
 
 | File Name                  | Description                                                                         |
 | :------------------------- | :---------------------------------------------------------------------------------- |
+| **Mona10.ttf**             | Integrated Font (Text + Color Emoji)                                                |
 | **Mona12.ttf**             | Integrated Font (Text + Emoji)                                                      |
+| **Mona10Text.ttf**         | 10px text only                                                                      |
+| **MonaS10Text.ttf**        | 10px text only                                                                      |
 | **Mona12Text{Region}.ttf** | Text-Only Font with fixed regional glyphs (for environments without `locl` support) |
-| **Mona12ColorEmoji.ttf**   | Color Emoji Only                                                                    |
+| **Mona10ColorEmoji.ttf**   | 10px Color Emoji Only                                                               |
+| **Mona12ColorEmoji.ttf**   | 12px Color Emoji Only                                                               |
 | **Mona12Emoji.ttf**        | Monochrome Emoji Only                                                               |
 
 ## Webfont Usage
@@ -104,8 +108,8 @@ You don't need to worry about this on high-resolution displays or for printed ma
 | Greek                 | ✅     | ✅          | ✅       | ✅        | ✅             | ✅     | ✅          |
 | Cyrillic              | ✅     | ✅          | ✅       | ✅        | ✅             | ✅     | ✅          |
 | Symbols / Punctuation | ✅     | ✅          | ❌       | ✅        | ✅             | ✅     | ✅          |
-| Monochrome Emoji      | ❌     | -           | -        | -         | -              | ✅     | ✅          |
-| Color Emoji           | ❌     | -           | -        | -         | -              | ✅     | ✅          |
+| Monochrome Emoji      | ❌     | ❌          | -        | -         | -              | ✅     | ✅          |
+| Color Emoji           | ✅     | ✅          | -        | -         | -              | ✅     | ✅          |
 
 You can check the detailed list of supported characters below.
 
